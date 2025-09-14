@@ -1,0 +1,16 @@
+Istilah
+.Field / Column
+.Row
+.Key
+  .Primary Key
+  .Foreign Key
+.Auto Increment
+.Relationship
+.Normalization
+
+DBMS
+.Oracle
+.MySQL
+.SQL Server
+.PostgreSQL
+.MongoDB

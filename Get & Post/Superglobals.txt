@@ -1,0 +1,8 @@
+Variabel Superglobals (tipe array associative)
+. $_GET
+. $_POST
+. $_REQUEST
+. $_SESSION
+. $_COOKIE
+. $_SESSION
+. $_ENV

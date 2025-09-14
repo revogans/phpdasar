@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: whitesmoke;
+}
+
+.jenis {
+ background-color: purple;
+ color: white;
+ width: 100px;
+ border-radius: 35px;
+ display: flex;
+ justify-content: center;
+ padding: 5px;
+}
